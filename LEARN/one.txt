@@ -1,0 +1,9 @@
+npm reset-project
+
+untuk mereset semua project
+
+    <Image source={require('../assets/images/adaptive-icon.png')}></Image>
+    --- untuk import images, dan foto upload pada assets ----
+
+    rnf <--- React Native Function Component ---)
+    rn
